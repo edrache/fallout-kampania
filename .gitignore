@@ -1,0 +1,5 @@
+# Podręczniki (prawa autorskie) i surowe transkrypcje zostają lokalnie
+docs/
+trans/
+.DS_Store
+.obsidian/workspace*.json
