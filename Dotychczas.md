@@ -23,7 +23,7 @@ Rada Taco Bell jest w loży prasowej Diamond City, tuż po zawarciu układu z bu
 - Diamond City zamyka bramy przed karawaną. Pod bramą ludzie z Taco Bell omal nie linczują Evie, rannej strażniczki; ratują ją Gideon i Quentin.
 - Miastem rządzi już nie Kowalski, lecz burmistrz McDonald. Pociąg z zimowymi zapasami miasta został obrabowany, więc miasto nikogo nie wpuszcza.
 - Układ: 30 osób z Taco Bell wchodzi od razu z kurami; reszta — zależnie od tego, ile zapasów rada odzyska.
-- Dr Duffy bada radę detektorem synteków. Quentin kompromituje urządzenie, choć wskazało go trafnie. Przy Adzie wynik jest niejednoznaczny, a przy burmistrzu — jak dostrzegł tylko Rusty — „syntek”.
+- Dr Duffy bada radę detektorem synteków. Quentin zakłóca pomiar i kompromituje urządzenie, choć wskazało go trafnie — detektor uznaje kurę Pinky za człowieka. Przy Adzie wynik jest niejednoznaczny, a przy burmistrzu — jak dostrzegł tylko Rusty — „syntek”.
 - Ada oznajmia, że Diamond City nie jest przyszłością Taco Bell.
 
 ## Postacie graczy

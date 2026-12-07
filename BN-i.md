@@ -34,7 +34,7 @@ Spis wszystkich BN-ów kampanii, aktualizowany po każdej sesji. Stan po: [[Sesj
 - **Charakter i cele:** daje ludziom siłę litanią powtarzaną przez tłum; chce, by każdy miał swój koc; odrzuca wszystko, co usuwa promieniowanie (jej wierni sabotowali kiedyś oczyszczacze w Taco Bell). W sporze o to, kogo wpuścić do miasta — za najsłabszymi.
 - **Relacje:** Rusty'ego nazywa swoją podporą; twierdzi, że Max ma w sobie ten sam „głos” co ona.
 - **Historia:**
-  - Sesja 1: w czasie exodusu urosła do roli duchowej przywódczyni karawany. Poszła sama do radioaktywnego blasku; Rusty wyniósł ją poparzoną i w transie, szepczącą o „naszym domu”. Wyzdrowiała bez trwałych uszkodzeń. Od tego czasu źle chodzi i jest noszona w lektyce z fotela samochodowego. W Diamond City detektor synteków dał przy niej niejednoznaczny wynik. Oznajmiła, że miasto nie jest przyszłością Taco Bell i że będzie musiała „zawalczyć o coś większego”.
+  - Sesja 1: w czasie exodusu urosła do roli duchowej przywódczyni karawany. Poszła sama do radioaktywnego blasku; Rusty wyniósł ją poparzoną i w transie, szepczącą o „naszym domu”. Wyzdrowiała bez trwałych uszkodzeń. Od tego czasu źle chodzi i jest noszona w lektyce z fotela samochodowego. W Diamond City detektor synteków dał przy niej niejednoznaczny wynik; gdy odłożyła kulę, wskoczyła na nią Pinky i wskaźnik pokazał „człowiek”. Oznajmiła, że miasto nie jest przyszłością Taco Bell i że będzie musiała „zawalczyć o coś większego”.
 - **Niewiadome:** kim naprawdę jest; co widziała; czym jest „głos”.
 
 ### Elvis
@@ -95,7 +95,7 @@ Spis wszystkich BN-ów kampanii, aktualizowany po każdej sesji. Stan po: [[Sesj
 - **Wygląd:** 50–60 lat, burza siwych włosów, okulary, fartuch, obwieszony przyrządami pomiarowymi.
 - **Charakter:** paranoik na punkcie synteków; domaga się badania każdego, kto wchodzi do miasta.
 - **Historia:**
-  - Sesja 1: zbadał radę; Quentin skompromitował jego urządzenie. Zabrał je ze sobą — zapewne naprawi.
+  - Sesja 1: zbadał radę; Quentin zakłócił pomiar i skompromitował jego urządzenie — detektor uznał kurę Pinky za człowieka („kura jest człowiekiem”). Zabrał je ze sobą — zapewne naprawi.
 
 ## Pod murami i na pustkowiach
 
